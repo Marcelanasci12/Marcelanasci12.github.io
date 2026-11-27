@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Marcela Lima · Desenvolvedora Front-end</title>
+  <meta name="description" content="Portfólio de Marcela do Nascimento Lima — desenvolvedora front-end, estudante de Sistemas de Informação no CESMAC, em Maceió-AL.">
+  <meta property="og:title" content="Marcela Lima · Desenvolvedora Front-end">
+  <meta property="og:description" content="Projetos, certificados e contato.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== MENU ===== -->
+  <header class="topo">
+    <a href="#inicio" class="marca">ml<span>.</span></a>
+    <button class="menu-btn" aria-label="Abrir menu" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+    <nav class="menu">
+      <a href="#sobre">Sobre</a>
+      <a href="#projetos">Projetos</a>
+      <a href="#habilidades">Habilidades</a>
+      <a href="#certificados">Certificados</a>
+      <a href="#contato" class="menu-cta">Contato</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ===== INÍCIO ===== -->
+    <section id="inicio" class="hero">
+      <p class="rotulo">Maceió · AL — disponível para oportunidades</p>
+      <h1>
+        Marcela<br>
+        <em>do Nascimento</em> Lima
+      </h1>
+      <p class="hero-sub">
+        Desenvolvedora <strong>front-end</strong> que também se vira bem no back-end,
+        no banco de dados e nas planilhas. Gosto de transformar problemas reais
+        de quem trabalha em interfaces simples de usar.
+      </p>
+      <div class="hero-acoes">
+        <a href="#projetos" class="btn btn-cheio">Ver projetos</a>
+        <a href="https://github.com/Marcelanasci12" target="_blank" rel="noopener" class="btn btn-linha">GitHub ↗</a>
+      </div>
+
+      <ul class="hero-dados">
+        <li><span>8º</span> período de Sistemas de Informação</li>
+        <li><span>89h</span> de Web Moderno com JavaScript</li>
+        <li><span>TCC</span> IARA — IA na rotina acadêmica</li>
+      </ul>
+    </section>
+
+    <!-- ===== SOBRE ===== -->
+    <section id="sobre" class="secao">
+      <div class="secao-cab">
+        <span class="num">01</span>
+        <h2>Sobre mim</h2>
+      </div>
+      <div class="sobre-grid">
+        <div class="sobre-texto">
+          <p>
+            Sou estudante do 8º período de <strong>Sistemas de Informação</strong> no
+            Centro Universitário CESMAC. Meu maior interesse é o desenvolvimento
+            <strong>front-end</strong>: já criei sites e projetos completos, do design no
+            Figma até o código publicado.
+          </p>
+          <p>
+            No dia a dia, trabalho na <strong>Médica Hospitalar</strong>, uma distribuidora de
+            material hospitalar em Maceió. Lá cuido da manutenção do banco de dados
+            <strong>Firebird</strong> do sistema da empresa, das cotações e compras em Excel e
+            crio ferramentas que facilitam a rotina da equipe, como o catálogo online
+            de produtos.
+          </p>
+          <p>
+            Esse contato direto com o negócio me ensinou a pensar no usuário final
+            antes do código.
+          </p>
+        </div>
+        <aside class="sobre-card">
+          <h3>Em resumo</h3>
+          <dl>
+            <dt>Formação</dt><dd>Sistemas de Informação — CESMAC (8º período)</dd>
+            <dt>Foco</dt><dd>Front-end, UI e acessibilidade</dd>
+            <dt>Também</dt><dd>Back-end, SQL / Firebird, Excel, Power BI</dd>
+            <dt>Local</dt><dd>Maceió, Alagoas</dd>
+          </dl>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ===== PROJETOS ===== -->
+    <section id="projetos" class="secao">
+      <div class="secao-cab">
+        <span class="num">02</span>
+        <h2>Projetos</h2>
+      </div>
+
+      <!-- Projeto em destaque: IARA -->
+      <article class="projeto destaque">
+        <div class="projeto-visual visual-iara">
+          <!-- Para usar um print: coloque a imagem em assets/img/iara.png e troque o conteúdo desta div por:
+               <img src="assets/img/iara.png" alt="Telas do IARA"> -->
+          <div class="mock-tela">
+            <div class="mock-barra"></div>
+            <div class="mock-logo">IARA</div>
+            <div class="mock-linha l1"></div>
+            <div class="mock-linha l2"></div>
+            <div class="mock-onda"></div>
+          </div>
+        </div>
+        <div class="projeto-info">
+          <p class="rotulo">Trabalho de Conclusão de Curso · 2026</p>
+          <h3>IARA — Inteligência Artificial na Rotina Acadêmica</h3>
+          <p>
+            Aplicativo mobile e gerenciador web que levam inteligência artificial para o
+            dia a dia acadêmico. Desenvolvido em dupla com Ana Lícia Souza: fiquei com o
+            <strong>front-end</strong> e o <strong>gerenciador web</strong> (painel administrativo),
+            da concepção no Figma à implementação.
+          </p>
+          <ul class="destaques">
+            <li>Paleta redesenhada com contraste <strong>WCAG AA</strong> (conferida no WebAIM)</li>
+            <li>Identidade visual unificada entre app e painel web</li>
+            <li>IA integrada no app e no gerenciador</li>
+          </ul>
+          <ul class="tags">
+            <li>Figma</li><li>Front-end</li><li>Acessibilidade</li><li>IA</li>
+          </ul>
+          <div class="projeto-links">
+            <a href="https://github.com/analiciasouza/iara-web" target="_blank" rel="noopener">Repositório web ↗</a>
+            <a href="https://github.com/analiciasouza/iara-mobile" target="_blank" rel="noopener">Repositório mobile ↗</a>
+          </div>
+        </div>
+      </article>
+
+      <div class="projetos-grid">
+
+        <article class="projeto">
+          <div class="projeto-visual visual-catalogo">
+            <span class="visual-icone">✚</span>
+          </div>
+          <div class="projeto-info">
+            <p class="rotulo">Projeto real · Médica Hospitalar</p>
+            <h3>Catálogo de produtos</h3>
+            <p>
+              Site com o catálogo da distribuidora, onde o cliente monta uma lista de
+              cotação e envia direto pelo WhatsApp da empresa, com os códigos internos
+              dos produtos. Visual baseado na identidade da marca.
+            </p>
+            <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>WhatsApp</li></ul>
+            <div class="projeto-links">
+              <a href="https://github.com/MedicaHospitalar/catalogo-medica-hospitalar" target="_blank" rel="noopener">Repositório ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="projeto">
+          <div class="projeto-visual visual-planora">
+            <span class="visual-palavra">PLANORA</span>
+          </div>
+          <div class="projeto-info">
+            <p class="rotulo">Negócio próprio</p>
+            <h3>PLANORA</h3>
+            <p>
+              Marca de planilhas profissionais feitas sob medida. Criei a identidade
+              visual, o Instagram e o site de apresentação.
+              <em>“Sua necessidade, nossa solução.”</em>
+            </p>
+            <ul class="tags"><li>Branding</li><li>Site</li><li>Excel</li></ul>
+            <div class="projeto-links">
+              <a href="https://github.com/Marcelanasci12/planora" target="_blank" rel="noopener">Repositório ↗</a>
+              <a href="https://instagram.com/planoraplanilhas" target="_blank" rel="noopener">@planoraplanilhas ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="projeto">
+          <div class="projeto-visual visual-dados">
+            <code>SELECT * FROM estoque<br>WHERE saldo = 0;</code>
+          </div>
+          <div class="projeto-info">
+            <p class="rotulo">Dados & automação</p>
+            <h3>Controle de itens zerados</h3>
+            <p>
+              Consulta no banco Firebird do ERP da empresa que lista os itens vendidos
+              que zeraram no estoque e alimenta a planilha de compras, poupando
+              conferência manual.
+            </p>
+            <ul class="tags"><li>SQL</li><li>Firebird</li><li>Excel</li></ul>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ===== HABILIDADES ===== -->
+    <section id="habilidades" class="secao">
+      <div class="secao-cab">
+        <span class="num">03</span>
+        <h2>Habilidades</h2>
+      </div>
+      <div class="hab-grid">
+        <div class="hab">
+          <h3>Front-end</h3>
+          <ul><li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>Design responsivo</li><li>Acessibilidade (WCAG)</li></ul>
+        </div>
+        <div class="hab">
+          <h3>Design</h3>
+          <ul><li>Figma</li><li>Prototipação</li><li>Paletas e contraste</li><li>Identidade visual</li></ul>
+        </div>
+        <div class="hab">
+          <h3>Back-end & dados</h3>
+          <ul><li>SQL</li><li>Firebird</li><li>Node.js</li><li>Git & GitHub</li></ul>
+        </div>
+        <div class="hab">
+          <h3>Análise</h3>
+          <ul><li>Excel avançado</li><li>Power BI</li><li>Planilhas sob medida</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CERTIFICADOS ===== -->
+    <section id="certificados" class="secao">
+      <div class="secao-cab">
+        <span class="num">04</span>
+        <h2>Certificados & atividades</h2>
+      </div>
+      <div class="cert-grid">
+        <a class="cert" href="assets/certificados/certificado-web-moderno-cod3r.pdf" target="_blank" rel="noopener">
+          <img src="assets/img/cert-web-moderno.jpg" alt="Certificado do Curso Web Moderno Completo com JavaScript" loading="lazy">
+          <div class="cert-info">
+            <p class="rotulo">Udemy · Cod3r · nov 2026 · 89h</p>
+            <h3>Curso Web Moderno Completo com JavaScript + Projetos</h3>
+            <span class="cert-ver">Ver certificado ↗</span>
+          </div>
+        </a>
+        <a class="cert" href="assets/certificados/certificado-obr-2026.pdf" target="_blank" rel="noopener">
+          <img src="assets/img/cert-obr.jpg" alt="Certificado da Olimpíada Brasileira de Robótica 2026" loading="lazy">
+          <div class="cert-info">
+            <p class="rotulo">OBR · CESMAC · set 2026 · 30h</p>
+            <h3>Comissão de arbitragem — Olimpíada Brasileira de Robótica, etapa estadual AL</h3>
+            <span class="cert-ver">Ver certificado ↗</span>
+          </div>
+        </a>
+        <div class="cert cert-vazio">
+          <p class="rotulo">Também</p>
+          <h3>Curso de Power BI</h3>
+          <!-- Quando tiver o PDF, siga o mesmo modelo dos cards acima -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CONTATO ===== -->
+    <section id="contato" class="secao contato">
+      <div class="secao-cab">
+        <span class="num">05</span>
+        <h2>Vamos conversar?</h2>
+      </div>
+      <p class="contato-texto">
+        Estou aberta a estágios, vagas júnior e projetos freelance de front-end.
+      </p>
+      <a class="contato-email" href="mailto:marcelanascil12@gmail.com">marcelanascil12@gmail.com</a>
+      <ul class="contato-links">
+        <li><a href="https://www.linkedin.com/in/marcela-lima-6a84b32b3" target="_blank" rel="noopener">LinkedIn ↗</a></li>
+        <li><a href="https://github.com/Marcelanasci12" target="_blank" rel="noopener">GitHub ↗</a></li>
+        <li><a href="https://instagram.com/planoraplanilhas" target="_blank" rel="noopener">PLANORA ↗</a></li>
+      </ul>
+    </section>
+
+  </main>
+
+  <footer class="rodape">
+    <p>© <span id="ano"></span> Marcela do Nascimento Lima · feito à mão em Maceió</p>
+    <a href="#inicio">voltar ao topo ↑</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
