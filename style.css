@@ -256,6 +256,18 @@ html, body { overflow-x: clip; }
 .visual-dados { background: var(--tinta); }
 .visual-dados code { font-family: var(--f-mono); color: var(--mar-claro); font-size: .95rem; line-height: 1.7; }
 
+.visual-java { background: #1f1638; }
+.visual-java code { font-family: var(--f-mono); color: #c9b6ff; font-size: .95rem; line-height: 1.7; }
+
+.visual-vovo { background: linear-gradient(135deg, #3fc1d9, #0a6b8a); }
+.visual-vovo .visual-palavra { color: var(--branco); letter-spacing: .04em; }
+
+.visual-auto { background: #ece6ff; }
+
+.cert-lista { display: flex; flex-direction: column; gap: 10px; }
+.cert-lista li { font-size: .92rem; color: var(--tinta-suave); line-height: 1.4; }
+.cert-lista strong { color: var(--tinta); font-weight: 600; }
+
 /* ===== HABILIDADES ===== */
 .hab-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
 .hab { padding: 28px 24px; border-radius: var(--raio); background: var(--fundo-2); }
@@ -279,7 +291,7 @@ html, body { overflow-x: clip; }
 .cert h3 { font-family: var(--f-display); font-weight: 600; font-size: 1.15rem; line-height: 1.3; }
 .cert-ver { margin-top: auto; font-weight: 600; font-size: .9rem; color: var(--roxo); }
 .cert-vazio {
-  padding: 28px; justify-content: flex-end; gap: 8px;
+  padding: 28px; justify-content: flex-start; gap: 14px;
   background: transparent; border-style: dashed;
 }
 .cert-vazio:hover { transform: none; box-shadow: none; }
